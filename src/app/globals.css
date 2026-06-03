@@ -89,6 +89,15 @@ body {
     radial-gradient(ellipse 50% 30% at 0% 50%, rgba(244, 246, 249, 1), transparent);
 }
 
+/* Platform horizontal scroll section */
+.platform-scroll-track {
+  overscroll-behavior: contain;
+}
+
+.platform-scroll-sticky {
+  touch-action: pan-y pinch-zoom;
+}
+
 /* Card hover lift */
 .card-hover {
   transition: box-shadow 0.2s ease, transform 0.2s ease;
