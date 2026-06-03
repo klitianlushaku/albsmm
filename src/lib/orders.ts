@@ -32,6 +32,10 @@ export interface Order {
   totalPrice: number;
   status: OrderStatus;
   adminNote?: string;
+  nowpaymentsInvoiceId?: string;
+  nowpaymentsPaymentId?: string;
+  paymentUrl?: string;
+  cryptoPaymentStatus?: string;
   createdAt: Date | null;
   updatedAt: Date | null;
 }
@@ -62,6 +66,10 @@ function mapOrder(id: string, data: Record<string, unknown>): Order {
     totalPrice: data.totalPrice as number,
     status: data.status as OrderStatus,
     adminNote: data.adminNote as string | undefined,
+    nowpaymentsInvoiceId: data.nowpaymentsInvoiceId as string | undefined,
+    nowpaymentsPaymentId: data.nowpaymentsPaymentId as string | undefined,
+    paymentUrl: data.paymentUrl as string | undefined,
+    cryptoPaymentStatus: data.cryptoPaymentStatus as string | undefined,
     createdAt: ts(data.createdAt),
     updatedAt: ts(data.updatedAt),
   };

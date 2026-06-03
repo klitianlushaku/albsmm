@@ -78,7 +78,7 @@ export default function OrdersPage() {
           <SectionLabel>Paneli</SectionLabel>
           <h1 className="text-3xl font-bold text-[#0a0f1a]">Porositë e mia</h1>
           <p className="mt-1 text-[#5c6578]">
-            Gjurmo statusin e porosive pas pagesës — si gjurmimi në kohë reale te Payop.
+            Gjurmo statusin e porosive pas pagesës.
           </p>
         </div>
       </div>
@@ -143,6 +143,14 @@ export default function OrdersPage() {
                       <dd className="font-mono text-xs text-[#5c6578]">{order.id}</dd>
                     </div>
                   </dl>
+                  {order.status === "pending_payment" && order.paymentUrl && (
+                    <a
+                      href={order.paymentUrl}
+                      className="mt-4 inline-flex rounded-full bg-[#0a0f1a] px-5 py-2 text-sm font-semibold text-white hover:bg-[#1a2234]"
+                    >
+                      Vazhdo pagesën crypto
+                    </a>
+                  )}
                   {order.adminNote && (
                     <p className="mt-3 rounded-xl bg-[#f4f6f9] px-3 py-2 text-sm text-[#5c6578]">
                       <span className="font-medium text-[#0a0f1a]">Shënim: </span>

@@ -89,9 +89,19 @@ body {
     radial-gradient(ellipse 50% 30% at 0% 50%, rgba(244, 246, 249, 1), transparent);
 }
 
-/* Platform horizontal scroll section */
+/* Platform scroll section */
 .platform-scroll-track {
   overscroll-behavior: contain;
+}
+
+.platform-scroll-snap {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scroll-padding-inline: 1rem;
+}
+
+.platform-mobile-slider {
+  -webkit-tap-highlight-color: transparent;
 }
 
 .platform-scroll-sticky {
