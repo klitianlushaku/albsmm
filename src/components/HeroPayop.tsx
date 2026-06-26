@@ -19,12 +19,13 @@ function HeroGrid({ heroWordmarkHidden }: { heroWordmarkHidden: boolean }) {
       {/* Left column */}
       <div className="flex flex-col justify-between gap-10 lg:min-h-[min(75vh,760px)]">
         <h2
-          className={`hero-wordmark font-bold lowercase tracking-tight text-[#0a0f1a] transition-opacity duration-300 ${
+          style={{ fontSize: 'clamp(4.25rem,15vw,8.5rem)' }}
+          className={`hero-wordmark text-3xl sm:text-4xl font-bold lowercase tracking-tight text-[#0a0f1a] transition-opacity duration-300 ${
             heroWordmarkHidden ? "pointer-events-none opacity-0" : "opacity-100"
           }`}
           aria-hidden={heroWordmarkHidden}
         >
-          albsmm
+          rrituSmm
         </h2>
         <p className="hero-subcopy max-w-md text-[#5c6578] lg:pb-4">
           Motor i fuqishëm për rritjen e audiencës — followers, likes dhe

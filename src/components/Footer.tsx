@@ -66,13 +66,13 @@ export function Footer() {
           <div>
             <h4 className="text-sm font-semibold text-[#0a0f1a]">Mbështetje</h4>
             <ul className="mt-4 space-y-2 text-sm text-[#5c6578]">
-              <li>Email: support@albsmm.com</li>
+              <li>Email: support@rrituSmm.com</li>
               <li>Pagesë e sigurt online</li>
             </ul>
           </div>
         </div>
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-[#e8ecf1] pt-8 text-sm text-[#5c6578] sm:flex-row">
-          <p>© {new Date().getFullYear()} AlbSMM — Të gjitha të drejtat e rezervuara</p>
+          <p>© {new Date().getFullYear()} rrituSmm — Të gjitha të drejtat e rezervuara</p>
           <div className="flex gap-6">
             <span className="hover:text-[#0a0f1a]">Kushtet</span>
             <span className="hover:text-[#0a0f1a]">Privatësia</span>

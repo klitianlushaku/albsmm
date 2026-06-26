@@ -1,8 +1,8 @@
 import { AuthForm } from "@/components/AuthForm";
 
 export const metadata = {
-  title: "Hyr | AlbSMM",
-  description: "Hyr ose regjistrohu në AlbSMM me Google.",
+  title: "Hyr | rrituSmm",
+  description: "Hyr ose regjistrohu në rrituSmm me Google.",
 };
 
 export default function AuthPage() {

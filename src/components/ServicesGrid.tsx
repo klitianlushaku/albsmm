@@ -15,7 +15,7 @@ export function ServicesGrid() {
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm text-[#5c6578] sm:text-base">
             Followers, likes, views, subscribers dhe më shumë — 12 platforma me
-            çmime transparente në stilin AlbSMM.
+            çmime transparente në stilin rrituSmm.
           </p>
         </div>
 

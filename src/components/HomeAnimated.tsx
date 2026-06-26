@@ -1,68 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { PlatformShowcase, PlatformSectionHeader } from "@/components/PlatformShowcase";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { HeroPayop } from "@/components/HeroPayop";
 import { Stagger } from "@/components/motion/Stagger";
 import { Reveal } from "@/components/motion/Reveal";
-import { fadeUp, fadeUpSm, slideFromRight, viewportOnce } from "@/lib/motion";
-import {
-  ArrowRight,
-  BarChart3,
-  Headphones,
-  ShieldCheck,
-  Zap,
-  Users,
-  Heart,
-  Eye,
-} from "lucide-react";
-
-const TOOLKIT = [
-  {
-    tag: "FOLLOWERS",
-    title: "Rritje followers për çdo platformë",
-    description:
-      "Followers për Instagram, Facebook, TikTok dhe më shumë — nga profile personale deri te bizneset.",
-    icon: Users,
-  },
-  {
-    tag: "LIKES",
-    title: "Likes që rrisin besueshmërinë",
-    description:
-      "Likes për postime, Reels dhe video që japin jehonë sociale të menjëhershme.",
-    icon: Heart,
-  },
-  {
-    tag: "VIEWS",
-    title: "Views për video dhe përmbajtje",
-    description:
-      "Views për YouTube, Reels dhe TikTok për të rritur arritjen organike.",
-    icon: Eye,
-  },
-  {
-    tag: "PANEL",
-    title: "Menaxho porositë në një vend",
-    description:
-      "Gjurmo statusin, pagesën dhe dorëzimin me një panel të pastër në kohë reale.",
-    icon: BarChart3,
-  },
-  {
-    tag: "SIGURI",
-    title: "Pagesë e sigurt, pa stres",
-    description:
-      "Porositë regjistrohen pas pagesës — transparencë e plotë për çdo klient.",
-    icon: ShieldCheck,
-  },
-  {
-    tag: "SHPEJTËSI",
-    title: "Dorëzim i shpejtë 24/7",
-    description:
-      "Fillojmë përpunimin sapo konfirmohet pagesa — shumica e shërbimeve brenda 24 orëve.",
-    icon: Zap,
-  },
-];
+import { slideFromRight } from "@/lib/motion";
+import { ArrowRight, Headphones } from "lucide-react";
+import { GrowthShowcaseSection } from "@/components/GrowthShowcaseSection";
 
 const PERKS = [
   {
@@ -132,42 +79,7 @@ export function HomeAnimated() {
         <PlatformShowcase />
       </section>
 
-      {/* Toolkit */}
-      <section className="overflow-hidden bg-[#f4f6f9] py-20 lg:py-28">
-        <div className="mx-auto max-w-6xl px-4 lg:px-6">
-          <Reveal variant="fadeUp">
-            <SectionLabel>Shërbimet tona</SectionLabel>
-            <h2 className="max-w-3xl text-3xl font-bold tracking-tight text-[#0a0f1a] sm:text-4xl">
-              Toolkit SMM i ndërtuar për rrjetet tuaja sociale. Nga followers te
-              views — të gjitha në një platformë.
-            </h2>
-          </Reveal>
-
-          <Stagger
-            direction="up"
-            className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-          >
-            {TOOLKIT.map((item) => (
-              <motion.article
-                key={item.tag}
-                variants={fadeUpSm}
-                className="card-hover rounded-2xl border border-[#e8ecf1] bg-white p-6"
-              >
-                <span className="inline-block rounded-md bg-[#c8f031]/30 px-2 py-0.5 text-[10px] font-bold tracking-wider text-[#0a0f1a]">
-                  {item.tag}
-                </span>
-                <item.icon className="mt-4 h-8 w-8 text-[#0a0f1a]" strokeWidth={1.5} />
-                <h3 className="mt-4 text-lg font-semibold text-[#0a0f1a]">
-                  {item.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#5c6578]">
-                  {item.description}
-                </p>
-              </motion.article>
-            ))}
-          </Stagger>
-        </div>
-      </section>
+      <GrowthShowcaseSection />
 
       {/* Perks — slide from right */}
       <section className="overflow-hidden border-y border-[#e8ecf1] bg-white py-16">

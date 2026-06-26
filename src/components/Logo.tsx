@@ -7,7 +7,7 @@ export function Logo({ className = "" }: { className?: string }) {
         A
       </span>
       <span className="text-lg font-semibold tracking-tight text-[#0a0f1a]">
-        AlbSMM
+        rrituSmm
       </span>
     </Link>
   );
@@ -20,7 +20,7 @@ export function WordmarkLogo({ className = "" }: { className?: string }) {
       href="/"
       className={`text-2xl font-bold lowercase tracking-tight text-[#0a0f1a] transition hover:opacity-80 sm:text-[1.75rem] ${className}`}
     >
-      albsmm
+      rrituSmm
     </Link>
   );
 }

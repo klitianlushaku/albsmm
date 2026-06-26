@@ -13,7 +13,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "AlbSMM — Rritja e audiencës për social media",
+  title: "rrituSmm — Rritja e audiencës për social media",
   description:
     "Followers, likes dhe views për Instagram, Facebook, YouTube dhe më shumë — panel SMM në shqip.",
 };

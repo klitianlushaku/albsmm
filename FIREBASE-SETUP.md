@@ -1,6 +1,6 @@
-# Firebase — hapat që mungojnë (projekti: albsmm-47ad0)
+# Firebase — hapat që mungojnë (projekti: rriituSMM-47ad0)
 
-Konfigurimi nga Console është kopjuar në `.env.local`. Duhet të aktivizosh edhe këto në [Firebase Console](https://console.firebase.google.com/project/albsmm-47ad0):
+Konfigurimi nga Console është kopjuar në `.env.local`. Duhet të aktivizosh edhe këto në [Firebase Console](https://console.firebase.google.com/project/rriituSMM-47ad0):
 
 ## 1. Google Sign-In (e detyrueshme)
 

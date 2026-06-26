@@ -59,6 +59,9 @@ body {
   letter-spacing: -0.04em;
 }
 
+/* Accent underline for partial wordmarks (e.g., 'Smm') */
+
+
 .hero-headline {
   font-size: clamp(2rem, 5.5vw, 3.5rem);
   max-width: 100%;
@@ -123,4 +126,14 @@ body {
 }
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
+}
+
+/* Growth showcase — 3D phone fan layout */
+.growth-phones-stage {
+  perspective: 1400px;
+  perspective-origin: 50% 60%;
+}
+
+.growth-phones-stage > div {
+  transform-style: preserve-3d;
 }

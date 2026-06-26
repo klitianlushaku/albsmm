@@ -92,7 +92,7 @@ function AuthFormInner() {
             href="/"
             className="text-3xl font-bold lowercase tracking-tight text-white hover:opacity-90"
           >
-            albsmm
+            rrituSmm
           </Link>
           <p className="mt-6 max-w-sm text-lg font-medium leading-snug text-white/90">
             Panel SMM në shqip — followers, likes dhe views për çdo platformë.

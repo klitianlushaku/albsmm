@@ -20,7 +20,7 @@ function tiers(
   type: ServiceType,
   label: string,
   prices: number[],
-  quantities = [1000, 3000, 5000, 10000, 15000, 50000]
+  quantities = [1000, 3000, 5000, 10000, 15000]
 ): ServicePackage[] {
   return quantities.map((quantity, i) => {
     const priceEur = prices[i];
@@ -41,46 +41,46 @@ function tiers(
 
 /** Çmimet nga Audienca Agency (zip) — EUR */
 export const SERVICE_PACKAGES: ServicePackage[] = [
-  ...tiers("instagram", "followers", metricLabel("followers"), [5, 8, 13, 26, 38, 74]),
-  ...tiers("instagram", "views", metricLabel("views"), [5, 11, 14, 19, 24, 32]),
-  ...tiers("instagram", "likes", metricLabel("likes"), [5, 9, 12, 19, 24, 35]),
+  ...tiers("instagram", "followers", metricLabel("followers"), [2, 6, 10, 20, 30]),
+  ...tiers("instagram", "views", metricLabel("views"), [2.5, 7.5, 12.5, 25, 37.5]),
+  ...tiers("instagram", "likes", metricLabel("likes"), [2.5, 7.5, 12.5, 25, 37.5]),
 
-  ...tiers("facebook", "likes", metricLabel("likes"), [5, 15, 23, 31, 53, 68]),
-  ...tiers("facebook", "views", metricLabel("views"), [5, 11, 16, 29, 37, 49]),
-  ...tiers("facebook", "followers", metricLabel("followers"), [7, 16, 24, 43, 58, 79]),
+  ...tiers("facebook", "likes", metricLabel("likes"), [3, 9, 15, 30, 45]),
+  ...tiers("facebook", "views", metricLabel("views"), [3, 9, 15, 30, 45]),
+  ...tiers("facebook", "followers", metricLabel("followers"), [3, 9, 15, 30, 45]),
 
-  ...tiers("tiktok", "followers", metricLabel("followers"), [6, 15, 24, 41, 59, 88]),
-  ...tiers("tiktok", "views", metricLabel("views"), [6, 15, 24, 41, 55, 85]),
-  ...tiers("tiktok", "likes", metricLabel("likes"), [7, 13, 22, 34, 45, 95]),
+  ...tiers("tiktok", "followers", metricLabel("followers"), [3.5, 10.5, 17.5, 35, 52.5]),
+  ...tiers("tiktok", "views", metricLabel("views"), [2, 6, 10, 20, 30]),
+  ...tiers("tiktok", "likes", metricLabel("likes"), [2.5, 7.5, 12.5, 25, 37.5]),
 
-  ...tiers("youtube", "subscribers", metricLabel("subscribers"), [28, 73, 115, 218, 239, 390]),
-  ...tiers("youtube", "likes", metricLabel("likes"), [8, 17, 28, 44, 63, 81]),
-  ...tiers("youtube", "views", metricLabel("views"), [9, 18, 26, 33, 41, 63]),
+  ...tiers("youtube", "subscribers", metricLabel("subscribers"), [19, 57, 95, 190, 285]),
+  ...tiers("youtube", "likes", metricLabel("likes"), [6, 18, 30, 60, 90]),
+  ...tiers("youtube", "views", metricLabel("views"), [3, 9, 15, 30, 45]),
 
-  ...tiers("twitter", "followers", metricLabel("followers"), [11, 22, 33, 44, 57, 79]),
-  ...tiers("twitter", "likes", metricLabel("likes"), [9, 21, 26, 48, 59, 78]),
-  ...tiers("twitter", "views", metricLabel("views"), [7, 16, 28, 31, 43, 65]),
+  ...tiers("twitter", "followers", metricLabel("followers"), [9, 27, 45, 90, 135]),
+  ...tiers("twitter", "likes", metricLabel("likes"), [7, 21, 35, 70, 105]),
+  ...tiers("twitter", "views", metricLabel("views"), [2.5, 7.5, 12.5, 25, 37.5]),
 
-  ...tiers("telegram", "members", metricLabel("members"), [6, 19, 34, 53, 68, 93]),
-  ...tiers("telegram", "views", metricLabel("views"), [6, 13, 22, 37, 53, 69]),
-  ...tiers("telegram", "likes", "Reactions", [4, 8, 13, 15, 19, 25], [1000, 3000, 5000, 10000, 15000, 50000]),
+  ...tiers("telegram", "members", metricLabel("members"), [3, 9, 15, 30, 45]),
+  ...tiers("telegram", "views", metricLabel("views"), [3, 9, 15, 30, 45]),
+  ...tiers("telegram", "likes", "Reactions", [3.5, 10.5, 17.5, 35, 52.5]),
 
-  ...tiers("twitch", "followers", metricLabel("followers"), [8, 18, 28, 45, 62, 95]),
-  ...tiers("twitch", "views", metricLabel("views"), [6, 14, 22, 38, 52, 78]),
+  ...tiers("twitch", "followers", metricLabel("followers"), [3.5, 10.5, 17.5, 35, 52.5]),
+  ...tiers("twitch", "views", metricLabel("views"), [3.5, 10.5, 17.5, 35, 52.5]),
 
-  ...tiers("linkedin", "followers", metricLabel("followers"), [12, 25, 38, 55, 72, 110]),
-  ...tiers("linkedin", "likes", metricLabel("likes"), [8, 16, 24, 38, 52, 85]),
+  ...tiers("linkedin", "followers", metricLabel("followers"), [10, 30, 50, 100, 150]),
+  ...tiers("linkedin", "likes", metricLabel("likes"), [10, 30, 50, 100, 150]),
 
-  ...tiers("threads", "followers", metricLabel("followers"), [6, 14, 20, 31, 38, 81]),
-  ...tiers("threads", "likes", metricLabel("likes"), [9, 14, 27, 47, 66, 140]),
+  ...tiers("threads", "followers", metricLabel("followers"), [5.5, 16.5, 27.5, 55, 82.5]),
+  ...tiers("threads", "likes", metricLabel("likes"), [6.5, 19.5, 32.5, 65, 97.5]),
 
-  ...tiers("spotify", "followers", metricLabel("followers"), [8, 18, 28, 45, 65, 95]),
-  ...tiers("spotify", "views", "Plays", [6, 15, 24, 38, 55, 85]),
+  ...tiers("spotify", "followers", metricLabel("followers"), [3, 9, 15, 30, 45]),
+  ...tiers("spotify", "views", "Plays", [3, 9, 15, 30, 45]),
 
-  ...tiers("whatsapp", "members", metricLabel("members"), [6, 19, 34, 53, 68, 93]),
+  ...tiers("whatsapp", "members", metricLabel("members"), [23, 69, 115, 230, 345]),
 
-  ...tiers("kick", "followers", metricLabel("followers"), [8, 18, 28, 45, 62, 95]),
-  ...tiers("kick", "views", metricLabel("views"), [6, 14, 22, 38, 52, 78]),
+  ...tiers("kick", "followers", metricLabel("followers"), [7, 21, 35, 70, 105]),
+  ...tiers("kick", "views", metricLabel("views"), [3, 9, 15, 30, 45]),
 ];
 
 export function getPackagesByPlatform(platform: PlatformId): ServicePackage[] {

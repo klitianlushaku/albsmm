@@ -2,7 +2,7 @@ import { ServicesGrid } from "@/components/ServicesGrid";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Shërbimet | AlbSMM",
+  title: "Shërbimet | rrituSmm",
   description:
     "Followers, likes, views dhe më shumë për çdo platformë sociale — çmime transparente.",
 };

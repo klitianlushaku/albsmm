@@ -1,4 +1,4 @@
-# AlbSMM — Panel SMM në shqip
+# rrituSmm — Panel SMM në shqip
 
 Aplikacion për shitje shërbimesh social media (ndjekës, pëlqime, shikime) me Firebase (Google Auth, Firestore), UI në shqip dhe panel admin për plotësimin e porosive.
 
