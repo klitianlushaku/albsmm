@@ -123,9 +123,13 @@ function GlassWidget({
   );
 }
 
-function InstagramScreen() {
+function InstagramScreen({ compact = false }: { compact?: boolean }) {
   return (
-    <div className="flex h-full min-h-[420px] flex-col bg-gradient-to-b from-[#1a1028] via-[#2d1b4e] to-[#111827] p-4 pt-8 text-white sm:min-h-[460px]">
+    <div
+      className={`flex flex-col bg-gradient-to-b from-[#1a1028] via-[#2d1b4e] to-[#111827] p-3 pt-7 text-white sm:p-4 sm:pt-8 ${
+        compact ? "min-h-[380px]" : "min-h-[420px] sm:min-h-[460px]"
+      }`}
+    >
       <div className="flex items-center gap-3">
         <div className="h-11 w-11 rounded-full bg-gradient-to-br from-[#f58529] via-[#dd2a7b] to-[#8134af] p-[2px]">
           <div className="flex h-full w-full items-center justify-center rounded-full bg-[#1a1028] text-xs font-bold">
@@ -138,24 +142,24 @@ function InstagramScreen() {
         </div>
       </div>
 
-      <div className="mt-5 grid grid-cols-3 gap-2 text-center">
+      <div className="mt-4 grid grid-cols-3 gap-1 text-center sm:mt-5 sm:gap-2">
         <div>
-          <p className="text-base font-bold">847</p>
-          <p className="text-[9px] text-white/50">Posts</p>
+          <p className="text-sm font-bold sm:text-base">847</p>
+          <p className="text-[8px] text-white/50 sm:text-[9px]">Posts</p>
         </div>
         <div>
           <motion.p
-            className="text-base font-bold text-[#84ff00]"
+            className="text-sm font-bold text-[#84ff00] sm:text-base"
             animate={{ opacity: [1, 0.7, 1] }}
             transition={{ duration: 2.5, repeat: Infinity }}
           >
             50.2K
           </motion.p>
-          <p className="text-[9px] text-white/50">Followers</p>
+          <p className="text-[8px] text-white/50 sm:text-[9px]">Followers</p>
         </div>
         <div>
-          <p className="text-base font-bold">1.2K</p>
-          <p className="text-[9px] text-white/50">Following</p>
+          <p className="text-sm font-bold sm:text-base">1.2K</p>
+          <p className="text-[8px] text-white/50 sm:text-[9px]">Following</p>
         </div>
       </div>
 
@@ -192,18 +196,24 @@ function InstagramScreen() {
         </div>
       </div>
 
-      <div className="mt-auto flex gap-1 pt-4">
-        {[1, 2, 3].map((i) => (
-          <div key={i} className="aspect-square flex-1 rounded-md bg-white/10" />
-        ))}
-      </div>
+      {!compact && (
+        <div className="mt-auto flex gap-1 pt-4">
+          {[1, 2, 3].map((i) => (
+            <div key={i} className="aspect-square flex-1 rounded-md bg-white/10" />
+          ))}
+        </div>
+      )}
     </div>
   );
 }
 
-function TikTokScreen() {
+function TikTokScreen({ compact = false }: { compact?: boolean }) {
   return (
-    <div className="relative flex h-full min-h-[480px] flex-col bg-[#0a0a0a] p-4 pt-8 text-white sm:min-h-[520px]">
+    <div
+      className={`relative flex flex-col bg-[#0a0a0a] p-3 pt-7 text-white sm:p-4 sm:pt-8 ${
+        compact ? "min-h-[380px]" : "min-h-[480px] sm:min-h-[520px]"
+      }`}
+    >
       <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#84ff00]/15 to-transparent" />
       <p className="relative text-[10px] font-semibold uppercase tracking-widest text-[#84ff00]">
         Analytics
@@ -279,9 +289,13 @@ function TikTokScreen() {
   );
 }
 
-function YouTubeScreen() {
+function YouTubeScreen({ compact = false }: { compact?: boolean }) {
   return (
-    <div className="flex h-full min-h-[420px] flex-col bg-[#0f0f0f] p-4 pt-8 text-white sm:min-h-[460px]">
+    <div
+      className={`flex flex-col bg-[#0f0f0f] p-3 pt-7 text-white sm:p-4 sm:pt-8 ${
+        compact ? "min-h-[380px]" : "min-h-[420px] sm:min-h-[460px]"
+      }`}
+    >
       <div className="flex items-center gap-2">
         <div className="flex h-9 w-9 items-center justify-center rounded-full bg-red-600 text-xs font-bold">
           YT
@@ -400,8 +414,57 @@ export function GrowthShowcaseSection() {
           </p>
         </Reveal>
 
-        {/* Phone stage */}
-        <div className="growth-phones-stage relative mx-auto mt-14 max-w-5xl sm:mt-16">
+        {/* Phone stage — mobile: swipe carousel */}
+        <div className="relative mx-auto mt-10 max-w-5xl md:mt-14 md:hidden">
+          <div className="-mx-4 flex snap-x snap-mandatory gap-5 overflow-x-auto px-[max(1rem,calc((100%-17.5rem)/2))] pb-4 scrollbar-hide">
+            {[
+              {
+                key: "instagram",
+                label: "Instagram",
+                ring: false,
+                screen: <InstagramScreen compact />,
+              },
+              {
+                key: "tiktok",
+                label: "TikTok",
+                ring: true,
+                screen: <TikTokScreen compact />,
+              },
+              {
+                key: "youtube",
+                label: "YouTube",
+                ring: false,
+                screen: <YouTubeScreen compact />,
+              },
+            ].map((item) => (
+              <div
+                key={item.key}
+                className="w-[min(78vw,17.5rem)] shrink-0 snap-center"
+              >
+                <PhoneFrame
+                  className={
+                    item.ring ? "ring-2 ring-[#84ff00]/30" : undefined
+                  }
+                >
+                  {item.screen}
+                </PhoneFrame>
+                <p
+                  className={`mt-3 text-center text-xs font-semibold uppercase tracking-wider ${
+                    item.ring ? "text-[#0a0f1a]" : "text-[#5c6578]"
+                  }`}
+                >
+                  {item.label}
+                </p>
+              </div>
+            ))}
+          </div>
+          <p className="text-center text-xs text-[#5c6578]">
+            Rrëshqit për Instagram, TikTok dhe YouTube
+          </p>
+        </div>
+
+        {/* Phone stage — desktop: parallax fan */}
+        <div className="growth-phones-stage relative mx-auto mt-14 hidden max-w-5xl sm:mt-16 md:block">
           <motion.div
             className="relative flex min-h-[520px] items-end justify-center sm:min-h-[580px] lg:min-h-[620px]"
             style={reduceMotion ? undefined : { scale: stageScale }}

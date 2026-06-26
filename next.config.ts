@@ -6,6 +6,17 @@ const nextConfig: NextConfig = {
   generateBuildId: async () => {
     return process.env.VERCEL_GIT_COMMIT_SHA ?? `build-${Date.now()}`;
   },
+  headers: async () => [
+    {
+      source: "/logo.png",
+      headers: [
+        {
+          key: "Cache-Control",
+          value: "public, max-age=0, must-revalidate",
+        },
+      ],
+    },
+  ],
 };
 
 export default nextConfig;

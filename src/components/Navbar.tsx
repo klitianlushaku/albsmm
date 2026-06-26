@@ -133,7 +133,7 @@ export function Navbar() {
             className={`transition-opacity duration-300 ${
               showWordmark
                 ? "opacity-100"
-                : "pointer-events-none opacity-0"
+                : "pointer-events-none opacity-0 max-md:pointer-events-auto max-md:opacity-100"
             }`}
           />
         </div>

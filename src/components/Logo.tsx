@@ -1,11 +1,22 @@
+import Image from "next/image";
 import Link from "next/link";
+
+/** Static logo — unoptimized so replacing public/logo.png shows after redeploy/refresh */
+export const LOGO_SRC = "/logo.png";
+export const LOGO_ALT = "rrituSmm";
 
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <Link href="/" className={`flex items-center gap-2 ${className}`}>
-      <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0a0f1a] text-sm font-bold text-[#c8f031]">
-        A
-      </span>
+    <Link href="/" className={`flex items-center gap-2.5 ${className}`}>
+      <Image
+        src={LOGO_SRC}
+        alt={LOGO_ALT}
+        width={36}
+        height={36}
+        unoptimized
+        className="h-9 w-9 shrink-0 object-contain"
+        priority
+      />
       <span className="text-lg font-semibold tracking-tight text-[#0a0f1a]">
         rrituSmm
       </span>
@@ -13,14 +24,19 @@ export function Logo({ className = "" }: { className?: string }) {
   );
 }
 
-/** Lowercase wordmark — header on scroll */
+/** Header logo */
 export function WordmarkLogo({ className = "" }: { className?: string }) {
   return (
-    <Link
-      href="/"
-      className={`text-2xl font-bold lowercase tracking-tight text-[#0a0f1a] transition hover:opacity-80 sm:text-[1.75rem] ${className}`}
-    >
-      rrituSmm
+    <Link href="/" className={`inline-flex items-center ${className}`}>
+      <Image
+        src={LOGO_SRC}
+        alt={LOGO_ALT}
+        width={120}
+        height={40}
+        unoptimized
+        className="h-9 w-auto max-w-[7.5rem] object-contain object-left sm:h-10 sm:max-w-[8.5rem]"
+        priority
+      />
     </Link>
   );
 }
